@@ -1,0 +1,60 @@
+Name: Rishuk
+Bullets Used: 9
+Monsters Killed: 6
+Life Remaining: 0
+Score: 3
+------------------------
+Name: Rishuk2
+Bullets Used: 6
+Monsters Killed: 3
+Life Remaining: -1
+Score: 0
+------------------------
+Name: Rishuk_3
+Bullets Used: 21
+Monsters Killed: 14
+Life Remaining: 0
+Score: 7
+------------------------
+Name: Rishuk_4
+Bullets Used: 1
+Monsters Killed: 0
+Life Remaining: 0
+Score: 0
+------------------------
+Name: Rishuk_best
+Bullets Used: 47
+Monsters Killed: 100
+Life Remaining: 3
+Score: 453
+------------------------
+Name: Rishuk__
+Bullets Used: 76
+Monsters Killed: 100
+Life Remaining: 2
+Score: 324
+------------------------
+Name: hello
+Bullets Used: 38
+Monsters Killed: 100
+Life Remaining: 2
+Score: 362
+------------------------
+Name: rishuk_
+Bullets Used: 58
+Monsters Killed: 100
+Life Remaining: 1
+Score: 242
+------------------------
+Name: Rish
+Bullets Used: 41
+Monsters Killed: 100
+Life Remaining: 1
+Score: 259
+------------------------
+Name: Rishuk_)
+Bullets Used: 20
+Monsters Killed: 100
+Life Remaining: 5
+Score: 680
+------------------------
