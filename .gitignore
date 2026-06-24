@@ -1,0 +1,21 @@
+# Compiled outputs
+*.exe
+*.o
+*.obj
+*.out
+
+# IDEs and editors
+.vscode/
+.vs/
+*.suo
+*.user
+*.userossc
+*.sln
+*.vcxproj
+*.filters
+
+# OS generated files
+Thumbs.db
+db.db
+Desktop.ini
+$RECYCLE.BIN/
